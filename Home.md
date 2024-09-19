@@ -23,5 +23,5 @@ It means for when Sharpness Constant is near zero only existence of color in his
 Then algorithm multiplies these blunted or sharped densities in distance of points of histogram from together and calculates summation of them.
 
 $$
- Merit_{r1,g1,b1} = \sum_{r2,g2,b2}^{}Blunted_{r2,g2,b2}\times Density(r1,g1,b1,r2,g2,b2)
+ Merit_{r1,g1,b1} = \sum_{r2,g2,b2}^{}Blunted_{r2,g2,b2}\times Distance(r1,g1,b1,r2,g2,b2)
 $$
