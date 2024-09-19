@@ -6,4 +6,4 @@ This class is written in C++ CLR ( C++ .Net ) but you can migrate it to native C
 
 Immediately after creating instance of this class you should call "ForegroundDetector3DH::Create" function to initialize the ForegroundDetector3DH instance.
 
-This class algorithm works base on a 3D Histogram. This 3D Histogram is a type of histogram that has 3 dimensions.
+This class algorithm works base on a 3D Histogram. This 3D Histogram is a type of histogram that has 3 dimensions for Red, Green and Blue colors.
