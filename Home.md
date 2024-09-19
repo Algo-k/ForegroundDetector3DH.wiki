@@ -9,7 +9,3 @@ Immediately after creating instance of this class you should call "ForegroundDet
 This class algorithm works base on a 3D Histogram. This 3D Histogram is a type of histogram that has 3 dimensions for Red, Green and Blue colors.
 
 ![ThreeDH](https://raw.githubusercontent.com/wiki/Algo-k/ForegroundDetector3DH/ThreeDH.jpg)
-
-<p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/wiki/Algo-k/ForegroundDetector3DH/ThreeDH.jpg" alt="ThreeDH" style="width: 200%; height: auto;">
-</p>
