@@ -14,4 +14,4 @@ This class algorithm works base on a 3D Histogram. This 3D Histogram is a type o
 
 Then algorithm calculates another histograms based on this histogram first it use a sharpness constant to control how much these color densities should have effect. The formula for the sharpness calculation is:
 
-$$ Blunted = Density^Sharpness $$
+$$ Blunted = (Density)^(Sharpness) $$
