@@ -4,3 +4,4 @@ This code target is only one class that conducts some calculations to produce th
 
 This class is written in C++ CLR ( C++ .Net ) but you can migrate it to native C++ easily ( No license currently exists ).
 
+Immediately after creating instance of this class you should call "Create" function to initialize the class.
