@@ -11,5 +11,5 @@ This class algorithm works base on a 3D Histogram. This 3D Histogram is a type o
 ![ThreeDH](https://raw.githubusercontent.com/wiki/Algo-k/ForegroundDetector3DH/ThreeDH.jpg)
 
 <p style="text-align: center;">
-  <img src="[URL_TO_YOUR_IMAGE](https://raw.githubusercontent.com/wiki/Algo-k/ForegroundDetector3DH/ThreeDH.jpg)" alt="ThreeDH" style="width: 200%; height: auto;">
+  <img src="https://raw.githubusercontent.com/wiki/Algo-k/ForegroundDetector3DH/ThreeDH.jpg" alt="ThreeDH" style="width: 200%; height: auto;">
 </p>
