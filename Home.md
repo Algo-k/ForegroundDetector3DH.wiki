@@ -21,3 +21,7 @@ $$
 It means for when Sharpness Constant is near zero only existence of color in histogram is important because resulted value is always near 1 and when this constant is increasing the impact of the density of color is more considered.
 
 Then algorithm multiplies these blunted or sharped densities in distance of points of histogram from together and calculates summation of them.
+
+$$
+ Merit_{r1,g1,b1}
+$$
