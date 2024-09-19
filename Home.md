@@ -11,3 +11,6 @@ This class algorithm works base on a 3D Histogram. This 3D Histogram is a type o
 <div align="center">
     <img src="https://raw.githubusercontent.com/wiki/Algo-k/ForegroundDetector3DH/ThreeDH.jpg" alt="3d histogram" width="40%">
 </div>
+
+Then algorithm calculates another histograms based on this histogram first it use a sharpness constant to control how much these color densities should have effect. The formula for the sharpness calculation is:
+
