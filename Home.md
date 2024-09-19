@@ -1,0 +1,6 @@
+Welcome to the ForegroundDetector3DH wiki!
+
+This code target is only one class that conducts some calculation to produce the best "Foreground Color" for a background image or the best "Background Color" for a foreground entity like "Rich Text" or a set of colorful objects.
+
+This class is written in C++ CLR ( C++ .Net ) but you can migrate it to native C++ easily ( No license currently exists ).
+
