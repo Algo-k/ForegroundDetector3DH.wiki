@@ -17,3 +17,5 @@ Then algorithm calculates another histograms based on this histogram first it us
 $$ 
 Blunted = Density^{Sharpness} 
 $$
+
+It means for when Sharpness Constant is near zero only existence of color in histogram is important because resulted value is always near 1 and when this constant is increasing the impact of the density of color is more considered.
