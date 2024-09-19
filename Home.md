@@ -15,7 +15,7 @@ This class algorithm works base on a 3D Histogram. This 3D Histogram is a type o
 Then algorithm calculates another histograms based on this histogram first it use a sharpness constant to control how much these color densities should have effect. The formula for the sharpness calculation is:
 
 $$ 
-Blunted = Density^{Sharpness} 
+Blunted_{r,g,b}= (Density_{r,g,b})^{Sharpness}
 $$
 
 It means for when Sharpness Constant is near zero only existence of color in histogram is important because resulted value is always near 1 and when this constant is increasing the impact of the density of color is more considered.
