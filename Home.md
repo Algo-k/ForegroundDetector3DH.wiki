@@ -34,3 +34,14 @@ $$
 
 The formula of calculating $Distance(r1,g1,b1,r2,g2,b2)$ is also a specific, important and tunable formula. <br>
 This formula consists of two parts colors distance and light level distance. It is calculating by p-norm for more information about p-norm see this [Link](https://en.wikipedia.org/wiki/Norm_(mathematics)).
+The formula is:
+
+$$\Delta r = r2 - r1$$
+
+$$\Delta g = g2 - g1$$
+ 
+$$\Delta b = b2 - b1$$
+
+$$\Delta l = (r2 + g2 + b2) - (r1 + g1 + b1)$$
+
+$$Dim_{Light} = Dim_{Red}+Dim_{Green}+Dim_{Blue}$$
