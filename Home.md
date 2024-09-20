@@ -46,4 +46,4 @@ $$\Delta l = (r2 + g2 + b2) - (r1 + g1 + b1)$$
 
 $$D=\left [ ((1-e_{l})\times \left|\Delta r \right|^{p}+(1-e_{l})\times \left|\Delta g \right|^{p}+(1-e_{l})\times \left|\Delta b \right|^{p}+e_{l}\times \left|\Delta l \right|^{p})^{\frac{1}{p}} \right ]^{d_{p}}$$
 
-Where $p$ is p-Norm, $d_{p}$ is the "Distance Power" that when is greater than one causes greater distances have more effect and e_{l} is the "Light Level Effect" that when is near one algorithm only consider Light Effect of colors and when is near zero does not mean that algorithm only consider different between colors but Lightness there has less effect.
+Where $p$ is p-Norm, $d_{p}$ is the "Distance Power" that when is greater than one causes greater distances have more effect and $e_{l}$ is the "Light Level Effect" that when is near one algorithm only consider Light Effect of colors and when is near zero does not mean that algorithm only consider different between colors but Lightness there has less effect.
