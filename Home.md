@@ -55,3 +55,7 @@ Where $p$ is p-Norm, $d_{p}$ is the "Distance Power" that when is greater than o
 <div style="text-align: justify;">
 You can test the algorithm by the tester program that is a C# WPF program. You can also change its parameter and manually tune it for deferent scenarios. Please note that this tester consider whole image and select a deferent color for whole the image but the text is placed almost in the center of image in real scenarios you can adapt it locally by controlling alpha parameter or consider only the region around the target object.
 </div>
+
+## Future
+
+I wish this code will progress in future and welcome any suggestions or criticism or bug report.
