@@ -25,3 +25,5 @@ Then algorithm multiplies these blunted or sharped densities in distance of poin
 $$
  Merit_{r1,g1,b1} = \sum_{r2,g2,b2}^{}Blunted_{r2,g2,b2}\times Distance(r1,g1,b1,r2,g2,b2)
 $$
+
+The formula of calculating $Distance(r1,g1,b1,r2,g2,b2)$ is also a specific, important and tunable formula.
