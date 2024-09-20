@@ -44,4 +44,5 @@ $$\Delta b = b2 - b1$$
 
 $$\Delta l = (r2 + g2 + b2) - (r1 + g1 + b1)$$
 
-$$Dim_{Light} = Dim_{Red}+Dim_{Green}+Dim_{Blue}$$
+$$D=\left [ ((1-e_{l})\times \left|\Delta r \right|^{p}+(1-e_{l})\times \left|\Delta g \right|^{p}+(1-e_{l})\times \left|\Delta b \right|^{p}+e_{l}\times \left|\Delta l \right|^{p})^{\frac{1}{p}} \right ]^{d_{p}}$$
+
