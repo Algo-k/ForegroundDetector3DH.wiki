@@ -7,6 +7,8 @@ This class is written in C++ CLR ( C++ .Net ) but you can migrate it to native C
 
 Immediately after creating instance of this class you should call "ForegroundDetector3DH::Create" function to initialize the ForegroundDetector3DH instance.
 
+## Algorithm
+
 This class algorithm works base on a 3D Histogram. This 3D Histogram is a type of histogram that has 3 dimensions for Red, Green and Blue colors.
 </div>
 <br>
@@ -47,3 +49,10 @@ $$\Delta l = (r2 + g2 + b2) - (r1 + g1 + b1)$$
 $$D=\left [ ((1-e_{l})\times \left|\Delta r \right|^{p}+(1-e_{l})\times \left|\Delta g \right|^{p}+(1-e_{l})\times \left|\Delta b \right|^{p}+e_{l}\times \left|\Delta l \right|^{p})^{\frac{1}{p}} \right ]^{d_{p}}$$
 
 Where $p$ is p-Norm, $d_{p}$ is the "Distance Power" that when is greater than one causes greater distances have more effect and $e_{l}$ is the "Light Level Effect" that when is near one algorithm only consider Light Effect of colors and when is near zero does not mean that algorithm only consider different between colors but Lightness there has less effect.
+
+## Usage
+
+<div style="text-align: justify;">
+You can test the algorithm by the tester program that is a C# WPF program. You can also change its parameter and manually tune it for deferent scenarios.
+Please note that this tester consider whole image and select a deferent color for whole the image but the text is placed almost in the center of image in real scenarios you can adapt it locally by controlling alpha parameter or consider only the region around the target object.
+</div>
