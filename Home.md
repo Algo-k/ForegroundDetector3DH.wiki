@@ -32,6 +32,5 @@ $$
  Merit_{r1,g1,b1} = \sum_{r2,g2,b2}^{}Blunted_{r2,g2,b2}\times Distance(r1,g1,b1,r2,g2,b2)
 $$
 
-<p align="justify">
 The formula of calculating $Distance(r1,g1,b1,r2,g2,b2)$ is also a specific, important and tunable formula. 
 This formula consists of two part colors distance and light level distance. It is calculating by p-norm for more information about p-norm see this [Link](https://en.wikipedia.org/wiki/Norm_(mathematics)).
