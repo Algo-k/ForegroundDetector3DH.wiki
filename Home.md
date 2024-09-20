@@ -1,10 +1,14 @@
 Welcome to the ForegroundDetector3DH wiki!
 
+<div style="text-align: justify;">
 This code target is only one class ( CppLibImaging::ForegroundDetector3DH) that conducts some calculations to produce the best "Foreground Color" for a background image or the best "Background Color" for a foreground entity like "Rich Text" or a set of colorful objects. I needed this class thus I created it and this project is still in progress.
+</div>
 
 This class is written in C++ CLR ( C++ .Net ) but you can migrate it to native C++ easily ( No license currently exists ).
 
+<div style="text-align: justify;">
 Immediately after creating instance of this class you should call "ForegroundDetector3DH::Create" function to initialize the ForegroundDetector3DH instance.
+</div>
 
 This class algorithm works base on a 3D Histogram. This 3D Histogram is a type of histogram that has 3 dimensions for Red, Green and Blue colors.
 
@@ -26,4 +30,6 @@ $$
  Merit_{r1,g1,b1} = \sum_{r2,g2,b2}^{}Blunted_{r2,g2,b2}\times Distance(r1,g1,b1,r2,g2,b2)
 $$
 
+<div style="text-align: justify;">
 The formula of calculating $Distance(r1,g1,b1,r2,g2,b2)$ is also a specific, important and tunable formula. This formula consists of two part colors distance and light level distance.
+</div>
