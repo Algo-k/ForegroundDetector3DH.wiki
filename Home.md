@@ -15,15 +15,19 @@ This class algorithm works base on a 3D Histogram. This 3D Histogram is a type o
 <div style="text-align: justify;">
 Then algorithm calculates another histograms based on this histogram first it use a sharpness constant to control how much these color densities should have effect. The formula for the sharpness calculation is:
 </div>
+
 $$ 
 Blunted_{r,g,b}= (Density_{r,g,b})^{Sharpness}
 $$
+
 <div style="text-align: justify;">
 It means for when Sharpness Constant is near zero only existence of color in histogram is important because resulted value is always near 1 and when this constant is increasing the impact of the density of color is more considered. Then algorithm multiplies these blunted or sharped densities in distance of points of histogram from together and calculates summation of them.
 </div>
+
 $$
  Merit_{r1,g1,b1} = \sum_{r2,g2,b2}^{}Blunted_{r2,g2,b2}\times Distance(r1,g1,b1,r2,g2,b2)
 $$
+
 <div style="text-align: justify;">
 The formula of calculating $Distance(r1,g1,b1,r2,g2,b2)$ is also a specific, important and tunable formula. This formula consists of two part colors distance and light level distance.
 </div>
